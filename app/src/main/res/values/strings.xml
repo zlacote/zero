@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Video</string>
+    <string name="hello_title">Привет, это пустышка ✨</string>
+    <string name="hello_desc">Идеальная стартовая структура: Kotlin + AndroidX + Material 3 + Edge-to-Edge. Просто добавляй свои экраны.</string>
+    <string name="btn_action">Нажми меня</string>
+    <string name="card_title">Готово к работе</string>
+    <string name="card_desc">minSdk 24 • targetSdk 35 • Dynamic Colors</string>
+    <string name="subtitle_template">%s • v1.0.0</string>
+</resources>
