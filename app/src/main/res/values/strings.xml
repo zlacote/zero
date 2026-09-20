@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Video</string>
-    <string name="hello_title">Привет, это пустышка ✨</string>
+    <string name="hello_title">Hi there!</string>
     <string name="hello_desc">Идеальная стартовая структура: Kotlin + AndroidX + Material 3 + Edge-to-Edge. Просто добавляй свои экраны.</string>
     <string name="btn_action">Нажми меня</string>
     <string name="card_title">Готово к работе</string>
